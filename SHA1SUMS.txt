@@ -1,0 +1,13 @@
+Houkago Shounen: After School Boy (DS) - English translation v1.0 - SHA-1 checksums
+
+The release download
+690a248191a550c3d227bb71a4a7b3b381d26919  HoukagoShounen-EN-v1.0.zip
+
+Files inside the zip
+17af52c9f584e2e2ddf1b90473a7eec119e7e1d2  HoukagoShounen-EN-v1.0.xdelta
+
+Your original files
+56e78a9664c8f644630b73d5e1f38fe8b1ddab45  Houkago Shounen (Japan).nds
+
+After patching
+2ed7cf9c7e7e71c4013800fa8a6ecf10a24b9d9e  Houkago Shounen (English).nds
