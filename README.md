@@ -107,7 +107,6 @@ text. Nothing about the story, the events or the rules was changed.
 - The shop signs, posters and other scenery inside the background pictures. They stay Japanese as part of the period setting.
 - The milk cap and candy wrapper designs, for the same reason.
 - The hiragana and katakana pages of the name entry are still there, next to the new Aa page.
-- The Konami logo.
 
 ## Known issues
 
